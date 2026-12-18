@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEIDOKU・RINDOKU|AI予想アプリ</title>
+<meta name="description" content="ボートレースの TEIDOKU と、競輪の RINDOKU。全レースをAIが毎朝予想する Android アプリです。">
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --text: #1b1f25;
+    --sub: #5f6670;
+    --hair: #e2e6ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111418;
+      --card: #1b1f25;
+      --text: #eef1f5;
+      --sub: #a7aeb8;
+      --hair: #2a3038;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+    line-height: 1.7;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 32px; }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: 0.02em; }
+  .lead { color: var(--sub); margin: 0 0 28px; }
+  .app {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: var(--card);
+    border: 1px solid var(--hair);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .app img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+  .app h2 { font-size: 19px; margin: 0; }
+  .app .kind { font-size: 13px; color: var(--sub); margin: 0 0 6px; }
+  .app p.desc { margin: 0 0 14px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .btn.play { background: var(--accent); color: #fff; }
+  .btn.sub { border: 1px solid var(--hair); color: var(--text); font-weight: 500; }
+  .teidoku { --accent: #1e5aa8; }
+  .rindoku { --accent: #0d9488; }
+  .note { font-size: 13px; color: var(--sub); margin-top: 28px; }
+  .note p { margin: 0 0 6px; }
+  footer { font-size: 12px; color: var(--sub); text-align: center; padding: 8px 20px 32px; }
+  @media (max-width: 480px) {
+    main { padding-top: 28px; }
+    .app { padding: 16px; gap: 14px; }
+    .app img { width: 56px; height: 56px; border-radius: 13px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>TEIDOKU・RINDOKU</h1>
+  <p class="lead">ボートレースと競輪の全レースを、AIが毎朝予想する Android アプリです。どちらも無料で使えます。</p>
+
+  <section class="app teidoku">
+    <img src="img/teidoku.png" alt="TEIDOKU のアイコン">
+    <div>
+      <p class="kind">ボートレース</p>
+      <h2>競艇AI予想 TEIDOKU</h2>
+      <p class="desc">AIがボートレース全レースの3連単を毎朝予想。本命・穴目の買い目、進入・展開予想、結果まで無料で。</p>
+      <div class="links">
+        <a class="btn play" href="https://play.google.com/store/apps/details?id=com.kurinaka.teidoku_app">Google Play で見る</a>
+        <a class="btn sub" href="/teidoku-app-data/privacy.html">プライバシーポリシー</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="app rindoku">
+    <img src="img/rindoku.png" alt="RINDOKU のアイコン">
+    <div>
+      <p class="kind">競輪</p>
+      <h2>競輪予想AI RINDOKU</h2>
+      <p class="desc">競輪の全レースをAIが毎朝予想。3連単の買い目、出走表、並び予想、選手メモ、締切の通知まで無料で使えます。</p>
+      <div class="links">
+        <a class="btn play" href="https://play.google.com/store/apps/details?id=com.kurinaka.rindoku">Google Play で見る</a>
+        <a class="btn sub" href="/keirin-app-data/privacy.html">プライバシーポリシー</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="note">
+    <p>予想は参考の情報です。的中や利益を約束するものではありません。舟券・車券の購入は20歳になってから、ご自身の判断でお願いします。</p>
+    <p>お問い合わせは、各アプリの Google Play のページにある連絡先からお願いします。</p>
+  </div>
+</main>
+<footer>TEIDOKU・RINDOKU</footer>
+</body>
+</html>
